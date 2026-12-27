@@ -1,0 +1,5 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Connectly</title><link rel="stylesheet" href="style.css">
+<header><h1>Connectly</h1><div id="account"></div></header>
+<main><textarea id="text" maxlength="500" placeholder="What's on your mind?"></textarea><button onclick="send('/posts',{text:$('#text').value}).then(()=>$('#text').value='')">Publish</button>
+<h2>People</h2><div id="users"></div><h2>Posts</h2><div id="posts"></div></main>
+<script src="common.js"></script><script src="app.js"></script>
